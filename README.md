@@ -7,6 +7,9 @@ https://pages.y7k.kr/galpi/ 에 GitHub Pages로 올리는 정적 사이트다. �
 | `/` | 앱 소개 |
 | `/support/` | 문의와 도움말 |
 | `/privacy/` | 개인정보 처리방침. 앱에 든 `PrivacyPolicy.txt`가 바뀌면 함께 고친다. |
+| `/404.html` | 없는 주소 안내. 프로젝트 경로 아래 어디서든 쓰이므로 링크는 `/galpi/`로 시작한다. |
+
+페이지를 고친 뒤 `python3 -I .github/tests/test_site.py`로 확인한다. 사이트에는 빌드가 없으므로(`.nojekyll`) 테스트는 손으로 돌린다.
 
 - 색, 간격, 모서리는 갈피 앱의 `DesignSystem/tokens.json`을 따른다. `memo` 색은 내 메모에만, `accent`는 누를 수 있는 것에만 쓴다.
 - 화면 이미지는 실제 앱을 찍은 것이다.
